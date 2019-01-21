@@ -1,0 +1,9 @@
+Welcome to the NSky wiki!
+## local.properties
+`
+bintray.user=xxx
+bintray.apikey=xxx
+`
+## 发布到[JCenter](https://bintray.com/)
+`gradlew install`
+`gradlew bintrayUpload`

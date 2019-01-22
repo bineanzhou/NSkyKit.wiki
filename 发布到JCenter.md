@@ -10,3 +10,5 @@ https://bintray.com/bintray/jcenter
 `gradlew bintrayUpload`
 
 [Add to JCenter](https://bintray.com/message/addPackageToJCenter?pkgPath=%2Fbineanzhou%2Fmaven%2Fstdlib&tab=general)
+
+https://bintray.com/bintray/jcenter?filterByPkgName=nsky

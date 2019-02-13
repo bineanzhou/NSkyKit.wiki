@@ -1,6 +1,4 @@
 # Welcome to the NSky wiki!
 ##  **任务列表**
 
-* 完成网络框架
-* 完成UI框架
-* 添加图片加载框架示例
+[NSkyCore核心基础库](https://github.com/bineanzhou/NSkyKit/projects/5)
